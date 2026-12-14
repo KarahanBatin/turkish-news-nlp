@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+<title>Örnek Haber</title>
+<item>
+<title>Yerli yapay zeka yatırımı açıklandı</title>
+<link>https://example.com/haber/1?utm_source=test</link>
+<description><![CDATA[<p>Teknoloji şirketi yeni yatırım planını duyurdu.</p>]]></description>
+<pubDate>Mon, 24 Aug 2026 10:00:00 +0300</pubDate>
+</item>
+<item>
+<title>İkinci örnek haber</title>
+<link>https://example.com/haber/2</link>
+<description>Bu bir sağlık haberi özetidir.</description>
+<pubDate>Sun, 23 Aug 2026 09:00:00 +0300</pubDate>
+</item>
+</channel>
+</rss>

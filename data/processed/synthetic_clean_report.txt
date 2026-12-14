@@ -1,0 +1,21 @@
+--- Sentetik Veri Temizleme v2.9 ---
+Kaynak dosya             : data\labeled\SENTETIK_HABERLER.jsonl
+Kaynak dosya değiştirildi: HAYIR
+Toplam kayıt             : 19560
+Temiz dosyaya alınan     : 17478
+Reddedilen               : 2082
+  JSON bozuk             : 30
+  Birebir/normalize tekrar: 2051
+  Geçersiz kayıt/kategori : 1
+Güvenle normalize edilen : 127
+20 kelimeden kısa, KORUNDU: 1360
+20-39 kelime, KORUNDU      : 9419
+Yakın benzer çift, SİLİNMEDİ: 541
+
+Oluşan dosyalar:
+  data\processed\SENTETIK_HABERLER_TEMIZ.jsonl
+  data\processed\SENTETIK_HABERLER_REDDEDILEN.jsonl
+  data\processed\synthetic_near_duplicates.txt
+  data\processed\synthetic_clean_manifest.json
+
+Not: Bilinmeyen kategoriler tahmin edilmez. Yakın benzerlikler yanlış pozitif riski nedeniyle otomatik silinmez.

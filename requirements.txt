@@ -1,0 +1,3 @@
+# v2 veri toplama ve etiketleme aşaması yalnızca Python standart kütüphanesini kullanır.
+# Ek paket kurulumu gerekmez.
+# Modelleme aşamasında pandas, scikit-learn, matplotlib vb. eklenecek.

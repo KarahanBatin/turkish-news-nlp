@@ -1,0 +1,15 @@
+{
+  "taxonomy_version": "1.0",
+  "language": "tr",
+  "categories": [
+    {"code": "economy_finance", "label_tr": "Ekonomi & Finans"},
+    {"code": "politics_public", "label_tr": "Siyaset & Kamu"},
+    {"code": "sports", "label_tr": "Spor"},
+    {"code": "technology", "label_tr": "Teknoloji"},
+    {"code": "science", "label_tr": "Bilim"},
+    {"code": "health", "label_tr": "Sağlık"},
+    {"code": "education", "label_tr": "Eğitim"},
+    {"code": "culture_arts", "label_tr": "Kültür & Sanat"},
+    {"code": "environment_climate", "label_tr": "Çevre & İklim"}
+  ]
+}

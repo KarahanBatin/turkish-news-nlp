@@ -1,0 +1,16 @@
+NOT: v2.8 ile sentetik kayıt formatı değişti.
+
+Geçerli kayıt biçimi yalnızca şudur:
+{"text":"Haber metni","main_topics":["Teknoloji"],"labels":["Teknoloji","Bilim"]}
+
+Eski title/content biçimini kullanma.
+Kullanılabilecek kategoriler yalnızca:
+Ekonomi & Finans
+Siyaset & Kamu
+Spor
+Teknoloji
+Bilim
+Sağlık
+Eğitim
+Kültür & Sanat
+Çevre & İklim

@@ -1,0 +1,33 @@
+TURKISH NEWS NLP projem için web üzerinde GERÇEK haberleri araştır ve kaynaklarıyla birlikte ETİKETLERİ HAZIR JSONL kayıtları oluştur.
+
+ÖNEMLİ
+- İnternetten gerçekten mevcut haber/olay bul.
+- Kaynak adı ve doğrudan haber URL'si zorunlu.
+- Haberin tam metnini kopyalama. Kaynağı temel alarak özgün, kısa bir haber özeti/yeniden anlatım yaz.
+- Etiketleri SEN doldur; projede arkada etiket çıkaran başka bir yapay zekâ yok.
+- Çıktı `data/labeled/AI_WEB_GERCEK_HABERLER_BURAYA.jsonl` dosyasına doğrudan yapıştırılacak.
+- Her satır tek geçerli JSON nesnesi olmalı. Markdown veya açıklama ekleme.
+
+KATEGORİ KODLARI
+- economy_finance
+- politics_public
+- sports
+- technology
+- science
+- health
+- education
+- culture_arts
+- environment_climate
+
+ETİKETLEME
+- 1 veya en fazla 2 ana konu.
+- Tek ana konu: topic_mode="single", primary_category ana konu.
+- İki eşit ana konu: topic_mode="mixed", primary_category=null.
+- main_topics içindeki bütün kategoriler labels içinde de yer almalı.
+- labels yalnızca gerçekten ilişkili kategorileri içermeli.
+
+ŞEMA ÖRNEĞİ
+{"id":"ai_web_000001","title":"Gerçek haber başlığı","content":"Kaynağa dayalı özgün kısa özet","source":"Kaynak Adı","published_at":"2026-08-24","url":"https://...","topic_mode":"single","main_topics":["technology"],"primary_category":"technology","labels":["technology"],"taxonomy_version":"1.2","label_status":"ai_web_labeled","data_origin":"real_event_ai_rewrite","generator_name":"MODEL_ADI"}
+
+NOT
+Bu kayıtlar gerçek olaya dayansa da metni AI yeniden yazdığı için `data_origin` mutlaka `real_event_ai_rewrite` olsun. Bunları gerçek makale test verisi olarak kullanmayacağız.

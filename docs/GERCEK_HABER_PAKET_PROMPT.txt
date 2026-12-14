@@ -1,0 +1,22 @@
+Webden bulduğun ve gerçekten doğrulayabildiğin Türkçe haberleri aşağıdaki formatta ver.
+
+KURALLAR:
+- Kaynak adı ve doğrudan haber URL'si zorunlu.
+- Haberin gerçek metnini uzun şekilde kopyalama. Telifli kaynağı birebir çoğaltmak yerine olguları özgün biçimde kısa/orta uzunlukta yeniden anlat.
+- URL ve kaynak gerçekten haberle eşleşmeli.
+- 1 veya en fazla 2 ana konu seç.
+- İlgili tüm kategorileri ILISKILI alanına ekle.
+- Kategoriler yalnızca şunlar olabilir: Ekonomi & Finans, Siyaset & Kamu, Spor, Teknoloji, Bilim, Sağlık, Eğitim, Kültür & Sanat, Çevre & İklim.
+- Paket dışında açıklama yazma.
+
+[TURKISH_NEWS_NLP_PACKAGE_V1]
+TUR: GERCEK
+BASLIK: Haber başlığı
+KAYNAK: Kaynak adı
+URL: https://...
+TARIH: YYYY-MM-DD
+ANA_KONULAR: Ekonomi & Finans
+ILISKILI: Ekonomi & Finans | Siyaset & Kamu
+---HABER---
+Haberin olgularını özgün biçimde anlatan metin.
+---SON---

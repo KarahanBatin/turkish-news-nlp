@@ -1,0 +1,37 @@
+Turkish News NLP veri setim için haber paketleri üret.
+
+Yalnızca aşağıdaki paket formatında çıktı ver. Açıklama, giriş, sonuç, markdown başlığı veya paket dışı yorum yazma. Birden fazla haber üretirsen paketleri arka arkaya ver.
+
+Kullanılabilecek kategori adları yalnızca şunlardır:
+- Ekonomi & Finans
+- Siyaset & Kamu
+- Spor
+- Teknoloji
+- Bilim
+- Sağlık
+- Eğitim
+- Kültür & Sanat
+- Çevre & İklim
+
+Kurallar:
+1. ANA_KONULAR alanında 1 veya en fazla 2 kategori olsun.
+2. ILISKILI alanında ANA_KONULAR içindeki bütün kategoriler mutlaka bulunsun.
+3. Sentetik haber yazıyorsan TUR: YAPAY_ZEKA yaz ve URETEN alanına kendi model/adını yaz.
+4. Gerçek haber getiriyorsan yalnızca web üzerinden doğruladığın gerçek bir haber kullan. TUR: GERCEK yaz. KAYNAK, URL ve TARIH gerçek ve doğrulanmış olsun. İçerik uydurma.
+5. Haberin ana konusu ve ilişkili konularını kendin belirle.
+6. Haber metni Türkçe olsun.
+
+Paket formatı:
+
+[TURKISH_NEWS_NLP_PACKAGE_V1]
+TUR: YAPAY_ZEKA
+BASLIK: ...
+KAYNAK: Sentetik
+URL:
+TARIH: 2026-08-24
+URETEN: ChatGPT
+ANA_KONULAR: Teknoloji
+ILISKILI: Teknoloji | Bilim
+---HABER---
+Haber metni burada.
+---SON---

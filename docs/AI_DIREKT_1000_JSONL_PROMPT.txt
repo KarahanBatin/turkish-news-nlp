@@ -1,0 +1,63 @@
+TURKISH NEWS NLP projem için ETİKETLERİ HAZIR sentetik Türkçe haber veri seti üret.
+
+HEDEF
+- İstediğim sayı kadar özgün Türkçe haber üret. Ben genelde 1000 kayıt isteyeceğim.
+- Çıktı doğrudan projemdeki `data/labeled/AI_SENTETIK_HABERLER_BURAYA.jsonl` dosyasına yapıştırılacak.
+- Arkada başka bir yapay zekâ veya etiketleyici yok. Bu nedenle HER KAYDIN ETİKETLERİNİ SEN DOLDUR.
+- Çıktıyı JSONL olarak ver: HER SATIR TEK BAŞINA GEÇERLİ BİR JSON NESNESİ OLSUN.
+- Markdown, ``` işareti, açıklama, başlık, sıra numarası veya JSON dizisi kullanma.
+- Mümkünse sonucu indirilebilir `.jsonl` dosyası olarak oluştur. Chat çıktısı sınırına takılıyorsa aynı şemayı bozmadan 100-200 kayıtlık parçalar halinde devam et.
+
+KATEGORİ KODLARI
+- economy_finance = Ekonomi & Finans
+- politics_public = Siyaset & Kamu
+- sports = Spor
+- technology = Teknoloji
+- science = Bilim
+- health = Sağlık
+- education = Eğitim
+- culture_arts = Kültür & Sanat
+- environment_climate = Çevre & İklim
+
+ETİKETLEME KURALI
+1. Her haberde 1 veya en fazla 2 ana konu olsun.
+2. Tek ana konu varsa:
+   - topic_mode = "single"
+   - main_topics = [ana_kategori]
+   - primary_category = ana_kategori
+3. İki ana konu gerçekten eşit ağırlıktaysa:
+   - topic_mode = "mixed"
+   - main_topics = [kategori1, kategori2]
+   - primary_category = null
+4. `labels`, haberde anlamlı biçimde bulunan tüm kategorileri içersin.
+5. main_topics içindeki her kategori mutlaka labels içinde de olsun.
+6. Bir haberi sırf çeşit olsun diye ilgisiz kategoriyle etiketleme.
+7. Kategoriler dengeli dağılsın; farklı sektörler, olay türleri, kurumlar, şehirler, kişiler ve anlatım biçimleri kullan.
+8. Aynı cümle kalıplarını tekrar tekrar kullanma.
+9. Haberler tamamen kurgusal/sentetik olsun; gerçek bir kaynaktan alınmış gibi gösterme.
+10. İçerik kısa ama sınıflandırma için yeterli olsun; tercihen 60-140 kelime.
+
+HER SATIRDA TAM OLARAK BU ALANLAR BULUNSUN
+{
+  "id": "ai_synth_000001",
+  "title": "Haber başlığı",
+  "content": "Haber metni",
+  "source": "AI Synthetic",
+  "published_at": null,
+  "url": null,
+  "topic_mode": "single",
+  "main_topics": ["technology"],
+  "primary_category": "technology",
+  "labels": ["technology", "economy_finance"],
+  "taxonomy_version": "1.2",
+  "label_status": "ai_generated",
+  "data_origin": "synthetic_ai",
+  "generator_name": "MODEL_ADI"
+}
+
+ID'LER
+- Birbirinden benzersiz olsun.
+- `ai_synth_000001`, `ai_synth_000002` ... şeklinde artarak ilerlesin.
+
+SON KURAL
+Bana sadece doğrudan dosyaya yapıştırabileceğim JSONL kayıtlarını ver. Etiketler zaten hazır olacak; sonradan etiket çıkarmaya çalışan bir AI olmayacak.

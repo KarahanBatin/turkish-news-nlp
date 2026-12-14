@@ -1,0 +1,5 @@
+# Bu dosyayı silmek zorunda değilsin.
+# ChatGPT, Kimi veya başka bir yapay zekâdan aldığın paketleri BU SATIRLARIN ALTINA yapıştır.
+# Yeni paketler geldikçe aynı dosyanın en altına ekleyebilirsin.
+# Sonra proje klasöründe: python3 src/import_inbox.py
+

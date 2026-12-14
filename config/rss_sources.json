@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "notes": "Kaynak kategori bilgisi yalnızca etiketleme önerisi olarak kullanılır; nihai etiket insan tarafından onaylanır.",
+  "sources": [
+    {
+      "id": "trt_economy",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/ekonomi_articles.rss",
+      "source_category": "ekonomi",
+      "suggested_primary_category": "economy_finance",
+      "enabled": true
+    },
+    {
+      "id": "trt_sports",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/spor_articles.rss",
+      "source_category": "spor",
+      "suggested_primary_category": "sports",
+      "enabled": true
+    },
+    {
+      "id": "trt_health",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/saglik_articles.rss",
+      "source_category": "sağlık",
+      "suggested_primary_category": "health",
+      "enabled": true
+    },
+    {
+      "id": "trt_education",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/egitim_articles.rss",
+      "source_category": "eğitim",
+      "suggested_primary_category": "education",
+      "enabled": true
+    },
+    {
+      "id": "trt_culture_arts",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/kultur_sanat_articles.rss",
+      "source_category": "kültür-sanat",
+      "suggested_primary_category": "culture_arts",
+      "enabled": true
+    },
+    {
+      "id": "trt_science_technology",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/bilim_teknoloji_articles.rss",
+      "source_category": "bilim-teknoloji",
+      "suggested_primary_category": null,
+      "enabled": true
+    },
+    {
+      "id": "trt_gundem",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/gundem_articles.rss",
+      "source_category": "gündem",
+      "suggested_primary_category": null,
+      "enabled": true
+    },
+    {
+      "id": "trt_turkiye",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/turkiye_articles.rss",
+      "source_category": "türkiye",
+      "suggested_primary_category": null,
+      "enabled": true
+    },
+    {
+      "id": "trt_dunya",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/dunya_articles.rss",
+      "source_category": "dünya",
+      "suggested_primary_category": null,
+      "enabled": true
+    },
+    {
+      "id": "trt_yasam",
+      "name": "TRT Haber",
+      "feed_url": "https://www.trthaber.com/yasam_articles.rss",
+      "source_category": "yaşam",
+      "suggested_primary_category": null,
+      "enabled": true
+    }
+  ]
+}

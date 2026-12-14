@@ -1,0 +1,20 @@
+{
+  "source_dataset": "interpress_news_category_tr_lite",
+  "taxonomy_version": "1.0",
+  "mapping": {
+    "kültürsanat": "culture_arts",
+    "ekonomi": "economy_finance",
+    "siyaset": "politics_public",
+    "eğitim": "education",
+    "spor": "sports",
+    "teknoloji": "technology",
+    "sağlık": "health",
+    "dünya": null,
+    "magazin": null,
+    "gündem": null
+  },
+  "notes": {
+    "null": "Bu sınıflar başka bir kategoriye zorla taşınmayacak. Ayrı inceleme/yeniden etiketleme gerektirir.",
+    "missing_project_categories": ["science", "environment_climate"]
+  }
+}

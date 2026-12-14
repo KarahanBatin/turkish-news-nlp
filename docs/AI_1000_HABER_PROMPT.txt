@@ -1,0 +1,44 @@
+Aşağıdaki kurallara göre Türkçe NLP veri setim için etiketlenmiş sentetik haber paketleri üret.
+
+HEDEF ADET: 1000
+
+KATEGORİLER:
+- Ekonomi & Finans
+- Siyaset & Kamu
+- Spor
+- Teknoloji
+- Bilim
+- Sağlık
+- Eğitim
+- Kültür & Sanat
+- Çevre & İklim
+
+KURALLAR:
+1. Her kayıt özgün bir Türkçe haber olsun. Aynı başlık, olay, kişi/kurum kombinasyonu ve cümle şablonlarını sürekli tekrar etme.
+2. Haberler gerçek bir haber diline benzesin fakat GERÇEK BİR HABER OLDUĞUNU İDDİA ETME. Bunlar sentetik eğitim örnekleridir.
+3. Her haberde 1 ana konu olsun. Gerçekten iki konu eşit ağırlıktaysa en fazla 2 ana konu yazabilirsin.
+4. ANA_KONULAR içindeki tüm kategoriler ILISKILI alanında da bulunmalı.
+5. Bir haber başka kategorilerle anlamlı biçimde ilişkiliyse onları da ILISKILI alanına ekle. Alakasız kategorileri ekleme.
+6. Haber metni tercihen 80-220 kelime arasında olsun. Çok kısa tek cümlelik kayıt üretme.
+7. Kategoriler, olay türleri, anlatım biçimleri, cümle uzunlukları ve kelime seçimi çeşitli olsun. Aynı kalıbı yüzlerce kez tekrar etme.
+8. Açıklama, numaralı liste, Markdown başlığı veya kod bloğu yazma. Yalnızca aşağıdaki paketleri art arda üret.
+9. URETEN alanına kendi adını/model adını yaz.
+10. Tek yanıta 1000 kayıt sığmıyorsa kaldığın yerden sonraki yanıtta devam et. Ben bütün yanıtları aynı TXT dosyasının sonuna ekleyeceğim.
+
+HER HABER İÇİN FORMAT TAM OLARAK ŞU:
+
+[TURKISH_NEWS_NLP_PACKAGE_V1]
+TUR: YAPAY_ZEKA
+BASLIK: Buraya özgün haber başlığı
+URETEN: MODEL_ADIN
+ANA_KONULAR: Teknoloji
+ILISKILI: Teknoloji | Bilim
+---HABER---
+Buraya haber metni gelecek.
+---SON---
+
+İki ana konu gerekiyorsa örnek:
+ANA_KONULAR: Teknoloji | Ekonomi & Finans
+ILISKILI: Teknoloji | Ekonomi & Finans | Bilim
+
+Şimdi paketleri üretmeye başla. Paketler dışında hiçbir şey yazma.
