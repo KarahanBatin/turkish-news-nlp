@@ -1,0 +1,64 @@
+{
+  "model_version": "3.0",
+  "trained_at": "2026-08-26T00:14:11+03:00",
+  "algorithm": "TF-IDF (1-2 word ngrams) + One-vs-Rest Linear SVM",
+  "training_records": 11707,
+  "synthetic_records": 11704,
+  "real_human_records": 3,
+  "feature_count": 76355,
+  "categories": [
+    {
+      "code": "economy_finance",
+      "label_tr": "Ekonomi & Finans"
+    },
+    {
+      "code": "politics_public",
+      "label_tr": "Siyaset & Kamu"
+    },
+    {
+      "code": "sports",
+      "label_tr": "Spor"
+    },
+    {
+      "code": "technology",
+      "label_tr": "Teknoloji"
+    },
+    {
+      "code": "science",
+      "label_tr": "Bilim"
+    },
+    {
+      "code": "health",
+      "label_tr": "Sağlık"
+    },
+    {
+      "code": "education",
+      "label_tr": "Eğitim"
+    },
+    {
+      "code": "culture_arts",
+      "label_tr": "Kültür & Sanat"
+    },
+    {
+      "code": "environment_climate",
+      "label_tr": "Çevre & İklim"
+    }
+  ],
+  "technical_validation": {
+    "main_topics": {
+      "exact_match": 0.9191343963553531,
+      "micro_f1": 0.9421579532814238,
+      "macro_f1": 0.9297929102004557,
+      "hamming_loss": 0.013161225006327512
+    },
+    "labels": {
+      "exact_match": 0.7277904328018223,
+      "micro_f1": 0.8988333623541703,
+      "macro_f1": 0.8925215743721222,
+      "hamming_loss": 0.036762844849405216
+    }
+  },
+  "validation_note": "Sentetik holdout skorudur; gerçek haber performansı olarak yorumlanmamalıdır.",
+  "score_note": "Tahmin 0-100 skorları kalibre edilmiş olasılık değildir.",
+  "sklearn_version": "1.6.1"
+}

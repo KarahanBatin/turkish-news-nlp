@@ -3,28 +3,10 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+.pytest_cache/
 
 # IDE / OS
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
-
-# Yerel veri
-/data/raw/*
-!/data/raw/README.md
-/data/labeled/news.jsonl
-/data/labeled/SENTETIK_HABERLER.jsonl
-/data/review/skipped.jsonl
-/data/review/actions_log.jsonl
-/data/processed/*.jsonl
-/data/processed/*.csv
-/data/processed/*.parquet
-
-# Eğitim modelleri
-/models/
-*.joblib
-*.pkl
-*.bin
-*.safetensors
-.pytest_cache/
